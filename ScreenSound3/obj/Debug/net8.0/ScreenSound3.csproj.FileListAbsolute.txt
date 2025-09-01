@@ -1,0 +1,14 @@
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\bin\Debug\net8.0\ScreenSound3.exe
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\bin\Debug\net8.0\ScreenSound3.deps.json
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\bin\Debug\net8.0\ScreenSound3.runtimeconfig.json
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\bin\Debug\net8.0\ScreenSound3.dll
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\bin\Debug\net8.0\ScreenSound3.pdb
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.GeneratedMSBuildEditorConfig.editorconfig
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.AssemblyInfoInputs.cache
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.AssemblyInfo.cs
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.csproj.CoreCompileInputs.cache
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.dll
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\refint\ScreenSound3.dll
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.pdb
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ScreenSound3.genruntimeconfig.cache
+F:\EstudoProgramacao\CSharp\Aula 3\ScreenSound3\ScreenSound3\ScreenSound3\obj\Debug\net8.0\ref\ScreenSound3.dll

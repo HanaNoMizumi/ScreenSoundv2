@@ -1,0 +1,50 @@
+﻿namespace ScreenSound.Modelos;
+
+internal class Musica : IAvaliavel
+{
+    private List<Avaliacao> notas = new();
+
+    public Musica(Artista artista, string nome)
+    {
+        Artista = artista;
+        Nome = nome;
+    }
+
+    public string Nome { get; }
+    public Artista Artista { get; }
+    public int Duracao { get; set; }
+    public int Lancamento { get; set; }
+    public bool Disponivel { get; set; }
+    public string DescricaoResumida => $"A música {Nome} pertence à banda {Artista}";
+
+    public double Media
+    {
+        get
+        {
+            if (notas.Count == 0) return 0;
+            else return notas.Average(a => a.Nota);
+        }
+    }
+
+    public void AdicionarNota(Avaliacao nota)
+    {
+            notas.Add(nota);
+    }
+
+    public void ExibirFichaTecnica()
+    {
+        Console.WriteLine($"Nome: {Nome}");
+        Console.WriteLine($"Artista: {Artista.Nome}");
+        Console.WriteLine($"Duração: {Duracao}");
+        if (Disponivel)
+        {
+            Console.WriteLine("Disponível no plano.");
+        }
+        else
+        {
+            Console.WriteLine("Adquira o plano Plus+");
+        }
+    }
+
+    public IEnumerable<Avaliacao> Notas => notas;
+}
